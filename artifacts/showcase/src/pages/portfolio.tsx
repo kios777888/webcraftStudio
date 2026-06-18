@@ -200,9 +200,9 @@ export default function Portfolio() {
                 <label htmlFor="budget" className="text-sm font-medium">{t("label_budget")}</label>
                 <select id="budget" name="budget" className="w-full px-4 py-3 rounded-xl border border-border bg-background focus:outline-none focus:ring-2 focus:ring-primary/20 transition-shadow" data-testid="select-budget">
                   <option value="">{t("select_budget")}</option>
-                  <option value="2k-5k">$2,000 - $5,000</option>
-                  <option value="5k-10k">$5,000 - $10,000</option>
-                  <option value="10k+">$10,000+</option>
+                  <option value="budget-1">{t("opt_budget_1")}</option>
+                  <option value="budget-2">{t("opt_budget_2")}</option>
+                  <option value="budget-3">{t("opt_budget_3")}</option>
                 </select>
               </div>
 
