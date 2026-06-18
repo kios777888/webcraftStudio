@@ -1,0 +1,62 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "JNk8gva46M47N3CpSiY-v"
+uri = "file://artifacts/showcase/public/images/hotel/hero.png"
+type = "image"
+title = "Luxury hotel lobby with warm lighting"
+
+[[generated]]
+id = "QNT_EgBkemqB5RfcZln7X"
+uri = "file://artifacts/showcase/public/images/hotel/room-1.png"
+type = "image"
+title = "Luxury hotel suite with ocean view"
+
+[[generated]]
+id = "85iHnQN3SUDk4svyarBnu"
+uri = "file://artifacts/showcase/public/images/clothing/hero.png"
+type = "image"
+title = "Bold streetwear fashion model"
+
+[[generated]]
+id = "ovt0AnRq3PT9127Z6y-du"
+uri = "file://artifacts/showcase/public/images/clothing/product-1.png"
+type = "image"
+title = "Streetwear hoodie product shot"
+
+[[generated]]
+id = "7adV1WiRI09fhbDI0eXzQ"
+uri = "file://artifacts/showcase/public/images/restaurant/hero.png"
+type = "image"
+title = "Wood-fired restaurant interior"
+
+[[generated]]
+id = "Nf1rgUKRxXd1GOS_E7i4a"
+uri = "file://artifacts/showcase/public/images/restaurant/dish-1.png"
+type = "image"
+title = "Refined wood-fired dish"
+
+[[generated]]
+id = "wEQGx0H6Hq5kl3cqUlzYE"
+uri = "file://artifacts/showcase/public/images/perfume/hero.png"
+type = "image"
+title = "Moody artisan perfume bottle"
+
+[[generated]]
+id = "WZCEI5QEObaWhhgYWsMuS"
+uri = "file://artifacts/showcase/public/images/perfume/bottle-1.png"
+type = "image"
+title = "Elegant perfume bottle"
+
+[[generated]]
+id = "VEFxvY5EnHNKeLC5x4lJ3"
+uri = "file://artifacts/showcase/public/images/portfolio/gym.png"
+type = "image"
+title = "Gym website homepage design"
+
+[[generated]]
+id = "d_2EWbxwBczEXS-NirL4o"
+uri = "file://artifacts/showcase/public/images/portfolio/salon.png"
+type = "image"
+title = "Salon website homepage design"
